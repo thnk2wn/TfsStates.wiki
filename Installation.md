@@ -39,3 +39,6 @@ Wait for the files to copy.
 On the start menu, look for a shortcut named TfsStates and click to open the app.
 
 ![start menu](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Install/StartMenu.png?raw=true)
+
+# Next Steps
+Proceed to [Initial Configuration](https://github.com/thnk2wn/TfsStates/wiki/Initial-Configuration) to configure your TFS connection.

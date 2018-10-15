@@ -3,7 +3,7 @@ Currently the setup is semi-manual. Later a setup installer may be created to fu
 
 # Download the Release
 
-Navigate to the [Latest release](https://github.com/thnk2wn/TfsStates/releases/latest).
+Navigate to the [Latest release](https://github.com/thnk2wn/TfsStates/releases/latest) - it's recommended to use Google Chrome for your browser to download the app.
 
 Click on the zip file to download the app.
 

@@ -40,5 +40,9 @@ On the start menu, look for a shortcut named TfsStates and click to open the app
 
 ![start menu](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Install/StartMenu.png?raw=true)
 
+On the first start of the app, Windows Firewall may prompt you to allow access. Ensure domain / workplace access is checked and click Allow Access so the app can communicate to TFS.
+
+![Firewall](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Install/Firewall.png?raw=true)
+
 # Next Steps
 Proceed to [Initial Configuration](https://github.com/thnk2wn/TfsStates/wiki/Initial-Configuration) to configure your TFS connection.

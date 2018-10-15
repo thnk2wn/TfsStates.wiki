@@ -9,3 +9,6 @@ Enter the connection information for the TFS server you want to connect to then 
 Verify that the settings saved and the connection could be made. If not check connection settings and your connectivity.
 
 ![Settings saved](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsSaved.png?raw=true)
+
+# Next Steps
+See [Running the TFS States Report](https://github.com/thnk2wn/TfsStates/wiki/Running-TFS-States-Report)

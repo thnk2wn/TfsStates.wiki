@@ -4,11 +4,11 @@ When you first launch the app the home page may tell you that TFS settings are m
 
 Enter the connection information for the TFS server you want to connect to then click Save.
 
-![Enter TFS Settings](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsEnter.png?raw=true)
+[![Enter TFS Settings](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsEnter.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsEnter.png?raw=true)
 
 Verify that the settings saved and the connection could be made. If not check connection settings and your connectivity.
 
-![Settings saved](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsSaved.png?raw=true)
+[![Settings saved](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsSaved.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsSaved.png?raw=true)
 
 # Next Steps
 See [Running the TFS States Report](https://github.com/thnk2wn/TfsStates/wiki/Running-TFS-States-Report)

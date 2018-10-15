@@ -16,4 +16,4 @@ Once complete the Excel report results will open and the screen will display an 
 # Report Excel Data
 The report excel file should automatically launch but sometimes if there's a problem you might need to click the View Report button (or if you closed the file and want to reopen).
 
-![Report Excel Data](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/ExcelAfter.png?raw=true)
+[![Report Excel Data](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/ExcelAfter.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/ExcelAfter.png?raw=true)

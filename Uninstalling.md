@@ -1,0 +1,1 @@
+Download and run [uninstall.bat](https://raw.githubusercontent.com/thnk2wn/TfsStates/master/uninstall.bat)

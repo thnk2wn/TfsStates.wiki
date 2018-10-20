@@ -1,3 +1,4 @@
-Download and run [uninstall.bat](https://raw.githubusercontent.com/thnk2wn/TfsStates/master/uninstall.bat)
+Right-click the below uninstall.bat link and click "Save link as" (Google Chrome is used in this example)
 
-<a href="https://raw.githubusercontent.com/thnk2wn/TfsStates/master/uninstall.bat" download>uninstall.bat</a>
+[uninstall.bat](https://raw.githubusercontent.com/thnk2wn/TfsStates/master/uninstall.bat)
+

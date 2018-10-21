@@ -1,21 +1,7 @@
-Right-click the below uninstall.bat link and click "Save link as" (Google Chrome is used in this example).
+From Control Panel navigate to Add / Remove Programs. Look for TfsStates and select it. Click Uninstall.
 
-## [uninstall.bat](https://raw.githubusercontent.com/thnk2wn/TfsStates/master/uninstall.bat)
+![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/ControlPanelUninstall.png?raw=true)
 
-![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/save-uninstall-script.png?raw=true)
+When prompted, click OK to confirm uninstall.
 
-Save uninstall.bat somewhere on your computer (for example your Downloads directory).
-
-![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/save-script.png?raw=true)
-
-Open uninstall.bat to run it and uninstall the app.
-
-![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/open-script.png?raw=true)
-
-Click Run on the confirmation dialog.
-
-![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/confirm.png?raw=true)
-
-You should see output similar to the below. Afterwards press Enter to exit or close the window.
-
-![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/uninstall-run.png?raw=true)
+![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Uninstall/UninstallConfirm.png?raw=true)

@@ -15,7 +15,7 @@ Click for a larger version.
 # Installation
 The [installation](https://github.com/thnk2wn/TfsStates/wiki/Installation) page shows where to download and how to install the application.
 
-## Configuration
+# Configuration
 * [Initial Configuration](https://github.com/thnk2wn/TfsStates/wiki/Initial-Configuration) details connecting to TFS
 * [Authenticating with Azure DevOps](https://github.com/thnk2wn/TfsStates/wiki/Authenticating-with-Azure-DevOps) details connecting to Azure DevOps
 

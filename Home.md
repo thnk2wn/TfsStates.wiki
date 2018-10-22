@@ -3,9 +3,13 @@
 TFS States is a tool that provides TFS reporting on work item state transitions in bulk (stories and bugs). Sample use cases include insight into work item history such as Dev/QA handover issues (back and forth) or PO accept/rejection rates.
 
 ## Sample Partial Report Output
+Click for a larger version.
+
 [![Excel example](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/ExcelExample2.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/ExcelExample2.png?raw=true)
 
 ## Sample Report Screen with Chart
+Click for a larger version.
+
 [![Excel example](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/AfterRunReport2.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Run/AfterRunReport2.png?raw=true)
 
 # Installation

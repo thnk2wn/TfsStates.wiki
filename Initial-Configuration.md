@@ -7,7 +7,7 @@ On the Settings page add connection(s), test them, and save. The data input will
 * [Self Hosted TFS / NTLM Authentication](#self-hosted-tfs--ntlm-authentication)
 
 ## Azure DevOps (formerly VSTS and VSO)
-Within your Azure DevOps project, click on your user profile and click security link.
+Azure DevOps connections require personal access tokens for this app. Within your Azure DevOps project, click on your user profile and click security link.
 
 ![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AzureDevOpsUserMenu.png?raw=true)
 

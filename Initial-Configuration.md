@@ -22,10 +22,9 @@ Give the token a name and for permissions, check Read under Work Items. Chose a 
 Click the Copy icon to copy the token to the clipboard.
 ![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AzureDevOpsPAT-Copy.png?raw=true)
 
-Back in the TfsStates App Settings screen, ensure the Connection Type is Azure DevOps and paste in the Personal Access Token then click Save.
+Back in the TfsStates App Settings screen, ensure the Connection Type is Azure DevOps and paste in the Personal Access Token then click Save. Verify that the settings saved and the connection could be made. If not check connection settings and your connectivity.
 
 ![](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AzureDevOpsTfsStatesSettings.png?raw=true)
-
 
 See also [Authenticate access with personal access tokens for Azure DevOps Services and TFS](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=vsts)
 
@@ -36,8 +35,6 @@ For self hosted TFS server in your network your settings might look like this:
 [![Enter TFS Settings](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsEnter.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsEnter.png?raw=true)
 
 Verify that the settings saved and the connection could be made. If not check connection settings and your connectivity.
-
-[![Settings saved](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsSaved.png?raw=true)](https://github.com/thnk2wn/TfsStates/blob/master/Wiki/Config/AppSettingsSaved.png?raw=true)
 
 # Next Steps
 See [Running the TFS States Report](https://github.com/thnk2wn/TfsStates/wiki/Running-TFS-States-Report)
